@@ -1,0 +1,14 @@
+C:\Users\49210334809\Desktop\Workspace#\LP\atividade operação aritmetica\bin\Debug\net10.0\atividade operação aritmetica.exe
+C:\Users\49210334809\Desktop\Workspace#\LP\atividade operação aritmetica\bin\Debug\net10.0\atividade operação aritmetica.deps.json
+C:\Users\49210334809\Desktop\Workspace#\LP\atividade operação aritmetica\bin\Debug\net10.0\atividade operação aritmetica.runtimeconfig.json
+C:\Users\49210334809\Desktop\Workspace#\LP\atividade operação aritmetica\bin\Debug\net10.0\atividade operação aritmetica.dll
+C:\Users\49210334809\Desktop\Workspace#\LP\atividade operação aritmetica\bin\Debug\net10.0\atividade operação aritmetica.pdb
+C:\Users\49210334809\Desktop\Workspace#\LP\atividade operação aritmetica\obj\Debug\net10.0\atividade operação aritmetica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\49210334809\Desktop\Workspace#\LP\atividade operação aritmetica\obj\Debug\net10.0\atividade operação aritmetica.AssemblyInfoInputs.cache
+C:\Users\49210334809\Desktop\Workspace#\LP\atividade operação aritmetica\obj\Debug\net10.0\atividade operação aritmetica.AssemblyInfo.cs
+C:\Users\49210334809\Desktop\Workspace#\LP\atividade operação aritmetica\obj\Debug\net10.0\atividade operação aritmetica.csproj.CoreCompileInputs.cache
+C:\Users\49210334809\Desktop\Workspace#\LP\atividade operação aritmetica\obj\Debug\net10.0\atividade operação aritmetica.dll
+C:\Users\49210334809\Desktop\Workspace#\LP\atividade operação aritmetica\obj\Debug\net10.0\refint\atividade operação aritmetica.dll
+C:\Users\49210334809\Desktop\Workspace#\LP\atividade operação aritmetica\obj\Debug\net10.0\atividade operação aritmetica.pdb
+C:\Users\49210334809\Desktop\Workspace#\LP\atividade operação aritmetica\obj\Debug\net10.0\atividade operação aritmetica.genruntimeconfig.cache
+C:\Users\49210334809\Desktop\Workspace#\LP\atividade operação aritmetica\obj\Debug\net10.0\ref\atividade operação aritmetica.dll
